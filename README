@@ -1,0 +1,48 @@
+# 🎭 Meme Generator
+
+Application fullstack de génération de mèmes avec authentification.
+
+## ✨ Fonctionnalités
+
+- 🔐 **Authentification** - Inscription et connexion sécurisée
+- 🎨 **Éditeur de mèmes** - Ajoutez du texte haut/bas sur vos images
+- 💾 **Téléchargement** - Sauvegardez vos créations
+- ❤️ **Interactions** - Likez et commentez les mèmes
+- 🖼️ **Galerie** - Découvrez les mèmes des autres utilisateurs
+- 👤 **Profil personnalisé** - Photo de profil, bio, réseaux sociaux
+- 📱 **Responsive** - Fonctionne sur mobile, tablette et desktop
+
+## 🛠️ Stack Technique
+
+| Composant | Technologie |
+|-----------|-------------|
+| Frontend | React.js |
+| Backend | Node.js + Express |
+| Base de données | MongoDB |
+| Authentification | JWT |
+| Upload | Multer |
+
+## 🚀 Installation
+
+```bash
+# Cloner le projet
+git clone https://github.com/DOWOU-Issa/meme-generator.git
+cd meme-generator
+
+# Installer les dépendances backend
+cd backend
+npm install
+
+# Créer le fichier .env
+cp .env.example .env
+# Modifier MONGO_URI et JWT_SECRET
+
+# Démarrer le backend
+npm run dev
+
+# Installer les dépendances frontend
+cd ../frontend
+npm install
+
+# Démarrer le frontend
+npm start
